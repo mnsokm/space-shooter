@@ -4,7 +4,7 @@ from sys import exit
 
 pygame.init()
 
-# images
+# images and stuff
 background_image = 'background.png'
 player_character_image = 'player.png'
 enemy_character_image = 'enemy.png'
