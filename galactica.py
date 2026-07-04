@@ -5,10 +5,10 @@ from sys import exit
 pygame.init()
 
 # images and stuff
-background_image = 'background.png'
-player_character_image = 'player.png'
-enemy_character_image = 'enemy.png'
-bullet = 'bullet.png'
+background_image = 'images/background.jpg'
+player_character_image = 'images/player.png'
+enemy_character_image = 'images/enemy.png'
+bullet = 'images/bullet.png'
 
 # Screen info
 screen_width = 800
