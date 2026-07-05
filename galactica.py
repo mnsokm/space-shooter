@@ -4,7 +4,7 @@ from sys import exit
 
 pygame.init()
 
-# images and stuff
+# images 
 background_image = 'images/background.jpg'
 player_character_image = 'images/player.png'
 enemy_character_image = 'images/enemy.png'
@@ -25,7 +25,6 @@ bullet_counter = 0
 
 
 # Player info
-
 player_image = pygame.image.load(player_character_image)
 player_X = 100
 player_Y = 300
@@ -93,8 +92,6 @@ class Player:
 
 
 # User defined functions
-
-
 def show_score(x,y):
     score = font.render('Destroyed: ' + str(destroy_value), True, (255, 255, 255))
     screen.blit(score, (x, y))
@@ -118,7 +115,7 @@ while running:
     if enemy_spawn == 10:
         enemy_list.append(Enemy())
 
-    # Font of score-box and game over display
+    # Font of score-box and gameover display
     font = pygame.font.Font('freesansbold.ttf', 32)
     font_game_over = pygame.font.Font('freesansbold.ttf', 50)
     total_score = pygame.font.Font('freesansbold.ttf', 25)
