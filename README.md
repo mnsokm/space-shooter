@@ -22,3 +22,7 @@ PyGame implementation of Galactica.
 * Destroy a certain amount of enemies, which can be changed in the code, to proceed to the next round
 * The speed of the enemies increases as the round number increases
 * Game over if player and enemy make contact
+
+### **Tips**
+
+* Make use of Virtual Environments
