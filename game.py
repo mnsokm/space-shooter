@@ -49,7 +49,7 @@ hitbox_debug = False
 # Classes
 class Bullet:
 
-    bullet_speed = 0.5
+    bullet_speed = 0.8
 
     def __init__(self, x, y):
         self.bullet_position_X = x
@@ -166,6 +166,9 @@ while start_screen_display:
                 start_screen_display = False
                 running = True
                 break
+            elif event.key == pygame.K_ESCAPE:
+                pygame.quit()
+                exit()
         else:
             pass
     pygame.display.update()
@@ -198,10 +201,14 @@ while running:
             pygame.quit()
             exit()
 
-        # Player movement
+        # Player movement and Exit
         if event.type == pygame.KEYDOWN:  # When key is pressed
 
-            if event.key == pygame.K_LEFT:
+            if event.key == pygame.K_ESCAPE:
+                pygame.quit()
+                exit()
+
+            elif event.key == pygame.K_LEFT:
                 player_X_change = -0.7
 
             elif event.key == pygame.K_RIGHT:
