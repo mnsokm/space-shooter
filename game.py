@@ -312,13 +312,17 @@ while running:
         # Restart prompt
         title_font = pygame.font.Font('freesansbold.ttf', 50)
         display = title_font.render("press SPACE to restart", True, (255, 255, 255))
-        
+        display_esc = title_font.render("press ESCAPE to exit", True, (255, 255, 255))
        
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 pygame.quit()
                 exit()
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_ESCAPE:
+                    pygame.quit()
+                    exit()
 
             # Restart 
             if event.type == pygame.KEYDOWN:
@@ -329,6 +333,7 @@ while running:
 
         screen.blit(background, (0, 0))
         screen.blit(display, (150, 100)) # Restart prompt
+        screen.blit(display_esc,(150, 400)) # Exit prompt
         game_over(260, 260, destroy_value)
         
         pygame.display.update()
